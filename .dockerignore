@@ -1,0 +1,77 @@
+# Git
+.git
+.github
+.gitignore
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kubeconfig
+kubeconfig*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and backups
+*.log
+*.sql.gz
+*.dump
+*.backup
+backups/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Files not needed in Docker images
+docs/
+reference/
+monitoring/
+postgres/
+scripts/
+
+# Documentation
+README.md
+
+# Additional secrets and credentials
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Kubernetes credentials
+kubeconfig
+kubeconfig-*
+.kube/
+
+# Terraform local files
+*.tfvars
+*.tfvars.json
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Local editor files
+.vscode/
+.idea/
