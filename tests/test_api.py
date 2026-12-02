@@ -5,7 +5,7 @@ from app import create_app
 
 def test_health_does_not_connect(client, monkeypatch):
     monkeypatch.setattr("app.connect", lambda: (_ for _ in ()).throw(AssertionError("No DB access allowed")))
-    assert client.get("/healthz").json == {"status": "ok"}
+    assert client.get("/healthz").json == {"status": "intentional-ci-failure"}
 
 
 def test_version_and_request_id(client):
